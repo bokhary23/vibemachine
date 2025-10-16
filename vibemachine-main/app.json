@@ -15,7 +15,8 @@
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSMicrophoneUsageDescription": "Vibemachine needs microphone access to stream audio to OpenAI."
-      }
+      },
+      "appleTeamId": "3G5W6KW763"
     },
     "android": {
       "adaptiveIcon": {
